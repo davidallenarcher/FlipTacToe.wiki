@@ -2,14 +2,15 @@
 ## Game Design Document
 ### Development Phases
 #### I - Local 2 Player Game
+This is MVP for the game
 1. FlipTacToeGamePhase
 2. FlipTacToeFace
 3. FlipTacToePiece
 4. FlipTacToeBoard
-5. Custom GameModeBase
-6. Custom GameStateBase
-7. Custom Player Pawn
-8. Custom Player Controller
+5. FlipTacGameModeBase
+6. FlipTacGameStateBase
+7. FlipTacPlayerPawn
+8. FlipTacPlayerController
 #### II - Pause Menu
 1. "Restart Game" option
 #### III - Main Menu
@@ -19,7 +20,11 @@
 1. 
 2. Main Menu: Change “Start Game” option to “Local 2 Player Game”
 3. Main Menu: Add “Network 2 Player Game” option
-#### V - Local AI Game
+#### V - Animations
+1. Piece Flipping
+2. Board Lid Opening and Closing
+3. Main Menu: Intro Sequence
+#### VI - Local AI Game
 1. 
 ### Enums
 #### FlipTacToeFace:Enum
@@ -36,7 +41,7 @@
 #### FlipTacToeCoordinate:Struct
 * Column:int32
 * Row:int32
-FlipTacToeTriple:Struct
+#### FlipTacToeTriple:Struct
 * Coordinate0:FlipTacToeCoordinate
 * Coordinate1:FlipTacToeCoordinate
 * Coordinate2:FlipTacToeCoordinate
