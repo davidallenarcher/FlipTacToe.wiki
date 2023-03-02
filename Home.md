@@ -1,16 +1,16 @@
 # Flip Tac Toe
 ## Game Design Document
 ### Development Phases
-I - Local 2 Player Game
-FlipTacToeGamePhase
-FlipTacToeFace
-FlipTacToePiece
-FlipTacToeBoard
-Custom GameModeBase
-Custom GameStateBase
-Custom Player Pawn
-Custom Player Controller
-II - Pause Menu
+#### I - Local 2 Player Game
+1. FlipTacToeGamePhase
+2. FlipTacToeFace
+3. FlipTacToePiece
+4. FlipTacToeBoard
+5. Custom GameModeBase
+6. Custom GameStateBase
+7. Custom Player Pawn
+8. Custom Player Controller
+#### II - Pause Menu
 Restart Game option
 III - Main Menu
 “Start Game” option
