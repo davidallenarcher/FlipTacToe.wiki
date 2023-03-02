@@ -1,5 +1,14 @@
 # Flip Tac Toe
 ## Game Design Document
+### Game Rules
+4x4 Gameboard
+16 two sided pieces (8 for each player)
+1. The current player flips on of the opponents pieces on the board to an empty orthogonal adjacent space on the board.
+ a. If there are no opponent pieces on the board with an empty orthogonal adjacent space available this step is skipped.
+ b. This step is automatically skipped on the first turn as the opponent has not places any pieces yet.
+2. The current player places one of their own pieces onto one of the 16 available spaces on the board.
+
+
 ### Development Phases
 #### I - Local 2 Player Game
 This is MVP for the game
