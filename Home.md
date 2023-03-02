@@ -2,8 +2,9 @@
 ## Game Design Document
 ### Game Rules
 #### Components
-4x4 Gameboard
-16 two sided pieces (8 for each player)
+* 4x4 Gameboard
+* 16 two sided pieces
+    * 8 for each player
 #### Win condition
 A player wins if they have three immovable pieces with the same shown face on the board adjacent to each other in a line.
 * The three adjacent pieces must show the same face
