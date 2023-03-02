@@ -1,6 +1,6 @@
 # Flip Tac Toe
 ## Game Design Document
-### Development Phases
+### Development Roadmap
 #### I - Local 2 Player Game
 This is MVP for the game
 1. FlipTacToeGamePhase
