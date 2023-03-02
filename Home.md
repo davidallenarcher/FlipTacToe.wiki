@@ -23,8 +23,6 @@ A player wins if they have three immovable pieces with the same shown face on th
 2. The current player places one of their own reserved pieces, with either of the two faces facing away from the board, onto one of the available spaces on the board.
     * Check for end game conditions
 3. The opponent now takes their turn starting at step 1.
-
-
 ### Development Phases
 #### I - Local 2 Player Game
 This is MVP for the game
