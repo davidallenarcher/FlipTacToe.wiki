@@ -6,7 +6,7 @@
 1. The current player flips on of the opponents pieces on the board to an empty orthogonal adjacent space on the board.
     * If there are no opponent pieces on the board with an empty orthogonal adjacent space available this step is skipped.
     * This step is automatically skipped on the first turn as the opponent has not places any pieces yet.
-2. The current player places one of their own pieces onto one of the 16 available spaces on the board.
+2. The current player places one of their own reserved pieces, with either of the two faces facing away from the board, onto one of the available spaces on the board.
 
 
 ### Development Phases
